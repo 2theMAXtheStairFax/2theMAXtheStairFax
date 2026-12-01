@@ -1,6 +1,6 @@
 ### Hi, I'm Don (2theMAX) 👋
 
-I build LoRa mesh radios, FPV aircraft and high-altitude weather payloads, and make YouTube videos and VRChat avatars. More at [spacefightermedia.com](https://www.spacefightermedia.com).
+I build LoRa mesh radios, FPV aircraft and high-altitude weather balloon payloads. More at [spacefightermedia.com](https://www.spacefightermedia.com).
 
 ---
 
@@ -14,9 +14,9 @@ These live as branches on my [MeshCore fork](https://github.com/2theMAXtheStairF
 
 | Project | Hardware | What it does |
 |---|---|---|
-| [Aerial repeater link](https://github.com/2theMAXtheStairFax/MeshCore/tree/heltec-v4-mavlink-gps) | Heltec V4 | MAVLink GPS location provider, so a repeater on an aircraft reports its position from the flight controller's GPS |
-| [u-blox M10 GPS](https://github.com/2theMAXtheStairFax/MeshCore/tree/heltec-t114-p1-gps) | Heltec T114 rev2 | Wires the GPS to the P1 header and runs GPS, Galileo, BeiDou, GLONASS and QZSS at the same time on the M10 |
-| [XIAO MG24 + LR2021](https://github.com/2theMAXtheStairFax/MeshCore/tree/xiao-mg24-lr2021) | Seeed Studio XIAO MG24 Sense | MeshCore port to the Silicon Labs MG24: repeater and companion firmware (BLE and USB), with a NiceRF LR2021 module on a Modular Mesh Maker carrier (sub-GHz) |
+| [Aerial repeater link](https://github.com/2theMAXtheStairFax/MeshCore/tree/heltec-v4-mavlink-gps) | Heltec V4 | Mavlink GPS passthrough, allows aircraft to send GPS coordinates and other telemetry back to an onboard MeshCore Repeater for adverts and telemetry pulls |
+| [u-blox M10 GPS](https://github.com/2theMAXtheStairFax/MeshCore/tree/heltec-t114-p1-gps) | Heltec T114 rev2 | M10 GPU Support, allows any M10 GPS to work with MeshCore. its wired to P1 header of a T114 and runs GPS, Galileo, BeiDou, GLONASS and QZSS
+| [XIAO MG24 + LR2021](https://github.com/2theMAXtheStairFax/MeshCore/tree/xiao-mg24-lr2021) | Seeed Studio XIAO MG24 Sense | MeshCore port to the Silicon Labs MG24: repeater and companion firmware (BLE and USB), with a NiceRF LR2021 module on a Modular Mesh Maker carrier board (sub-GHz) |
 
 ## 🎈 Weather & High Altitude
 
